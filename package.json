@@ -1,0 +1,21 @@
+{
+  "name": "@keychord/chords-com.apple.keychainaccess",
+  "displayName": "Keychain Access",
+  "version": "0.0.3",
+  "description": "Chords for Keychain Access (com.apple.keychainaccess).",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KeyChord/chords-com.apple.keychainaccess"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "bun test --isolate"
+  },
+  "dependencies": {
+    "@keychord/chords-menu": "workspace:*"
+  },
+  "devDependencies": {
+    "@keychord/chordtest": "workspace:*",
+    "@keychord/config": "catalog:"
+  }
+}
